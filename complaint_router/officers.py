@@ -1,0 +1,96 @@
+from __future__ import annotations
+
+from complaint_router.schemas import Officer
+
+
+def default_officers() -> list[Officer]:
+    return [
+        Officer(
+            officer_id="OFF-001",
+            name="Ananya Rao",
+            department="water",
+            zones=["north", "central"],
+            languages=["en", "hi"],
+            skills=["water leakage", "pipeline", "drainage", "sewage overflow", "contamination"],
+            rank="lead",
+            max_workload=25,
+            open_case_count=8,
+        ),
+        Officer(
+            officer_id="OFF-002",
+            name="Vikram Singh",
+            department="electricity",
+            zones=["east", "central"],
+            languages=["en", "hi"],
+            skills=["power outage", "street light", "sparking", "transformer", "electric pole"],
+            rank="senior",
+            max_workload=22,
+            open_case_count=11,
+        ),
+        Officer(
+            officer_id="OFF-003",
+            name="Farah Khan",
+            department="sanitation",
+            zones=["south", "central"],
+            languages=["en", "hi", "ur"],
+            skills=["garbage", "waste", "sweeping", "mosquito", "public toilet"],
+            rank="lead",
+            max_workload=24,
+            open_case_count=9,
+        ),
+        Officer(
+            officer_id="OFF-004",
+            name="Nikhil Menon",
+            department="roads",
+            zones=["west", "central"],
+            languages=["en", "hi"],
+            skills=["pothole", "road repair", "footpath", "traffic signal", "encroachment"],
+            rank="senior",
+            max_workload=20,
+            open_case_count=6,
+        ),
+        Officer(
+            officer_id="OFF-005",
+            name="Meera Iyer",
+            department="health",
+            zones=["north", "east", "central"],
+            languages=["en", "hi", "ta"],
+            skills=["hospital", "clinic", "food poisoning", "stray animal bite", "disease outbreak"],
+            rank="lead",
+            max_workload=18,
+            open_case_count=5,
+        ),
+        Officer(
+            officer_id="OFF-006",
+            name="Arjun Das",
+            department="public_safety",
+            zones=["south", "west", "central"],
+            languages=["en", "hi", "bn"],
+            skills=["fire risk", "unsafe building", "illegal dumping", "noise", "public nuisance"],
+            rank="senior",
+            max_workload=18,
+            open_case_count=10,
+        ),
+    ]
+
+
+CATEGORY_TO_DEPARTMENT = {
+    "water_leakage": "water",
+    "sewage_overflow": "water",
+    "water_contamination": "water",
+    "power_outage": "electricity",
+    "street_light": "electricity",
+    "electrical_hazard": "electricity",
+    "garbage_collection": "sanitation",
+    "mosquito_breeding": "sanitation",
+    "public_toilet": "sanitation",
+    "pothole": "roads",
+    "traffic_signal": "roads",
+    "footpath_damage": "roads",
+    "health_hazard": "health",
+    "food_safety": "health",
+    "animal_bite": "health",
+    "fire_safety": "public_safety",
+    "unsafe_building": "public_safety",
+    "noise_complaint": "public_safety",
+}
